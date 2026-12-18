@@ -1,0 +1,2 @@
+# Catalog provenance
+29 manually drafted artist/title pairs, original editorial tags. Unverified factual candidates, not a licensed third-party database. No audio, covers or lyrics. Verify recordings and MBIDs against CC0 core MusicBrainz data before release. Context and obscurity tags are hypotheses, not measured acoustic/popularity data. No commercial deployment. Eight deterministic query tests passed; real browser and qualitative testing pending.
