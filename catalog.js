@@ -1,16 +1,5 @@
 globalThis.MagicCatalog=[
   {
-    "artist": "Mount Shrine",
-    "title": "Winter Rest",
-    "genre": "dark ambient",
-    "source": "original editorial draft",
-    "verified": false,
-    "tags": [
-      "sleep",
-      "relax"
-    ]
-  },
-  {
     "artist": "Lustmord",
     "title": "Black Star",
     "genre": "dark ambient",
@@ -32,11 +21,13 @@ globalThis.MagicCatalog=[
     "artist": "Dire Straits",
     "title": "Sultans of Swing",
     "genre": "classic rock",
-    "source": "original editorial draft",
-    "verified": false,
+    "source": "MusicBrainz core facts CC0",
+    "verified": true,
     "tags": [
       "focus"
-    ]
+    ],
+    "sourceUrl": "https://musicbrainz.org/release/f603bf1b-be54-40f6-aa76-524d7680809b",
+    "contextEvidence": "editorial candidate; listening validation pending"
   },
   {
     "artist": "Pink Floyd",
@@ -110,9 +101,11 @@ globalThis.MagicCatalog=[
     "artist": "Haken",
     "title": "Cockroach King",
     "genre": "progressive metal",
-    "source": "original editorial draft",
-    "verified": false,
-    "tags": []
+    "source": "MusicBrainz core facts CC0",
+    "verified": true,
+    "tags": [],
+    "sourceUrl": "https://musicbrainz.org/release/5a964da6-21e3-43f7-aa64-2823d0a18a97",
+    "contextEvidence": "editorial candidate; listening validation pending"
   },
   {
     "artist": "Opeth",
@@ -190,12 +183,14 @@ globalThis.MagicCatalog=[
     "artist": "Bill Evans",
     "title": "Peace Piece",
     "genre": "jazz",
-    "source": "original editorial draft",
-    "verified": false,
+    "source": "MusicBrainz core facts CC0",
+    "verified": true,
     "tags": [
       "relax",
       "sleep"
-    ]
+    ],
+    "sourceUrl": "https://musicbrainz.org/release/ec4c68d2-7fdb-45c5-9518-68681f120ac1",
+    "contextEvidence": "editorial candidate; listening validation pending"
   },
   {
     "artist": "Miles Davis",
@@ -255,11 +250,13 @@ globalThis.MagicCatalog=[
     "artist": "Mastodon",
     "title": "Blood and Thunder",
     "genre": "groove metal",
-    "source": "original editorial draft",
-    "verified": false,
+    "source": "MusicBrainz core facts CC0",
+    "verified": true,
     "tags": [
       "gojira"
-    ]
+    ],
+    "sourceUrl": "https://musicbrainz.org/release/c4f372ec-066e-48a9-a71e-325152155ab9",
+    "contextEvidence": "editorial candidate; listening validation pending"
   },
   {
     "artist": "Lamb of God",
@@ -280,5 +277,116 @@ globalThis.MagicCatalog=[
     "tags": [
       "gojira"
     ]
+  },
+  {
+    "artist": "Mount Shrine",
+    "title": "Winter Restlessness",
+    "genre": "dark ambient",
+    "tags": [
+      "sleep",
+      "relax"
+    ],
+    "source": "Artist label: factual title and artist only",
+    "sourceUrl": "https://cryochamber.bandcamp.com/album/winter-restlessness",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Mount Shrine",
+    "title": "Lifeless Indoors",
+    "genre": "dark ambient",
+    "tags": [
+      "sleep",
+      "relax"
+    ],
+    "source": "Artist label: factual title and artist only",
+    "sourceUrl": "https://cryochamber.bandcamp.com/album/winter-restlessness",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Mount Shrine",
+    "title": "Exile",
+    "genre": "dark ambient",
+    "tags": [
+      "sleep",
+      "relax"
+    ],
+    "source": "Artist label: factual title and artist only",
+    "sourceUrl": "https://cryochamber.bandcamp.com/album/winter-restlessness",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Gojira",
+    "title": "Ocean Planet",
+    "genre": "progressive metal",
+    "tags": [],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/6ea45c08-3cfa-461a-aa4d-4cc404fcfa86",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Gojira",
+    "title": "Backbone",
+    "genre": "progressive metal",
+    "tags": [],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/6ea45c08-3cfa-461a-aa4d-4cc404fcfa86",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Gojira",
+    "title": "From the Sky",
+    "genre": "progressive metal",
+    "tags": [],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/6ea45c08-3cfa-461a-aa4d-4cc404fcfa86",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Tord Gustavsen Trio",
+    "title": "Deep as Love",
+    "genre": "jazz",
+    "tags": [
+      "sleep",
+      "relax",
+      "underground"
+    ],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/3c4960ec-2206-3278-aad1-4ad3de9dcf2d",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Tord Gustavsen Trio",
+    "title": "Graceful Touch",
+    "genre": "jazz",
+    "tags": [
+      "sleep",
+      "relax",
+      "underground"
+    ],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/3c4960ec-2206-3278-aad1-4ad3de9dcf2d",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
+  },
+  {
+    "artist": "Tord Gustavsen Trio",
+    "title": "Song of Yearning",
+    "genre": "jazz",
+    "tags": [
+      "sleep",
+      "relax",
+      "underground"
+    ],
+    "source": "MusicBrainz core facts CC0",
+    "sourceUrl": "https://musicbrainz.org/release/3c4960ec-2206-3278-aad1-4ad3de9dcf2d",
+    "verified": true,
+    "contextEvidence": "editorial candidate; listening validation pending"
   }
 ];
