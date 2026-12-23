@@ -1,0 +1,8 @@
+# Wikidata structured data CC0. Export CSV and retain the query/date.
+# If the whole query times out, run in batches of genres by shortening VALUES.
+SELECT DISTINCT ?artist_mbid ?genre WHERE {
+  VALUES ?genre { "dark ambient"@en "ambient"@en "drone"@en "space ambient"@en "sleep ambient"@en "classic rock"@en "progressive rock"@en "hard rock"@en "psychedelic rock"@en "alternative rock"@en "indie rock"@en "post-rock"@en "folk rock"@en "blues rock"@en "punk rock"@en "heavy metal"@en "progressive metal"@en "groove metal"@en "death metal"@en "technical death metal"@en "melodic death metal"@en "thrash metal"@en "black metal"@en "doom metal"@en "sludge metal"@en "post-metal"@en "power metal"@en "symphonic metal"@en "metalcore"@en "jazz"@en "cool jazz"@en "modal jazz"@en "smooth jazz"@en "bebop"@en "hard bop"@en "free jazz"@en "jazz fusion"@en "vocal jazz"@en "bossa nova"@en "blues"@en "soul"@en "funk"@en "hip hop"@en "trip hop"@en "downtempo"@en "electronica"@en "techno"@en "house"@en "classical"@en "minimalism"@en }
+  ?g rdfs:label ?genre.
+  ?artist wdt:P434 ?artist_mbid; wdt:P136 ?g.
+}
+LIMIT 30000
